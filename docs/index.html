@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSV Data Processing</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        tr:hover {
+            background-color: #f0f0f0;
+        }
+
+        .result-section {
+            margin-bottom: 30px;
+        }
+
+        .average-age {
+            font-size: 18px;
+            font-weight: bold;
+            color: #007bff;
+            margin-top: 10px;
+        }
+
+        pre {
+            background-color: #f4f4f4;
+            padding: 15px;
+            border-radius: 5px;
+            overflow-x: auto;
+            border-left: 4px solid #007bff;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSV Data Processing Results</h1>
+
+        <!-- Part 2: 2D Array -->
+        <div class="result-section">
+            <h2>Part 2: Parsed CSV (2D Array)</h2>
+            <div id="part2"></div>
+        </div>
+
+        <!-- Part 3: Array of Objects -->
+        <div class="result-section">
+            <h2>Part 3: Transformed to Objects</h2>
+            <div id="part3"></div>
+        </div>
+
+        <!-- Part 4: Manipulated Data -->
+        <div class="result-section">
+            <h2>Part 4: Manipulated Data</h2>
+            <div id="part4"></div>
+            <div class="average-age">Average Age: <span id="averageAge"></span></div>
+        </div>
+
+        <!-- Part 5: CSV Output -->
+        <div class="result-section">
+            <h2>Part 5: Converted Back to CSV</h2>
+            <pre id="part5"></pre>
+        </div>
+    </div>
+
+    <script>
+        // Part 2: Parse CSV into 2D Array
+        function parseCSV(csvString) {
+            const rows = csvString.split('\n');
+            const header
